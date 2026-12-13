@@ -1,208 +1,246 @@
 🌱 KrishiMitra AI
 
-A Multilingual Agricultural Intelligence Model for Indian Farmers
+Bilingual AI-Powered Agricultural Assistant for Smarter Farming
 
-Building accessible, responsible and localized agricultural intelligence through Adaptive AI.
+KrishiMitra AI is an AI-powered agricultural assistant designed to help farmers access useful farming information in Kannada and English. It focuses on providing accessible agricultural guidance across crop farming, irrigation, soil science, pest and disease management, and sustainable agriculture.
 
 ---
 
-🚀 Overview
+🌍 Problem Statement
 
-KrishiMitra AI is an AI-powered agricultural intelligence project designed to help Indian farmers access useful agricultural knowledge in their preferred language.
+Farmers often face difficulties accessing reliable agricultural information in their preferred language. Language barriers, limited access to digital resources, and challenges in understanding farming practices can affect agricultural decision-making.
 
-The project aims to develop a specialized multilingual AI model that understands agricultural questions in Kannada and English and provides clear, practical and responsible farming guidance.
+KrishiMitra AI aims to make agricultural knowledge more accessible through a bilingual AI-based approach.
 
-By combining agricultural knowledge, multilingual data generation and adaptive model customization, KrishiMitra AI aims to make agricultural information more accessible to farming communities.
+💡 Our Solution
 
-🎯 Problem Statement
+KrishiMitra AI is designed to:
 
-Indian farmers face several challenges when accessing agricultural information:
+- Support agricultural questions in Kannada and English.
+- Provide farming-related information across multiple agricultural domains.
+- Use a customized AI model trained through supervised fine-tuning.
+- Support accessible agricultural knowledge for farming communities.
+- Provide a dashboard for exploring dataset and evaluation information.
 
-- Limited availability of reliable agricultural information in regional languages.
-- Difficulty understanding complex agricultural terminology.
-- Challenges identifying possible crop diseases and pest-related problems.
-- Limited access to understandable information about soil, irrigation and crop management.
-- Lack of accessible, localized AI-based agricultural assistance.
+🎯 Project Objectives
 
-General-purpose AI systems may not always provide sufficiently localized or domain-specific agricultural guidance.
+1. Improve access to agricultural knowledge.
+2. Support Kannada and English agricultural queries.
+3. Explore domain-specific AI model customization.
+4. Organize agricultural knowledge across five focus areas.
+5. Build a dashboard to monitor project data and evaluation progress.
 
-💡 Proposed Solution
+🧠 AI Approach
 
-KrishiMitra AI aims to develop a specialized agricultural intelligence model that:
+The project uses a customized model development workflow.
 
-- Understands agricultural questions in Kannada and English.
-- Provides understandable crop cultivation guidance.
-- Explains common crop disease symptoms and possible causes.
-- Shares information about pest prevention and soil management.
-- Provides irrigation and nutrient-management guidance.
-- Promotes responsible and sustainable farming practices.
+Component| Technology / Approach
+Base model| Gemma 3 4B
+Model training| Supervised Fine-Tuning (SFT)
+Fine-tuning method| LoRA
+Training optimization| Adaption AutoScientist
+Dataset| Synthetic bilingual agricultural Q&A
+Languages| Kannada and English
+Dashboard| Streamlit
+Data visualization| Plotly
+Programming language| Python
 
-✨ Key Features
+🏗️ System Architecture
 
-1. Multilingual Understanding: Kannada and English agricultural question understanding.
-2. Crop Intelligence: Agricultural information for common crops.
-3. Disease Awareness: Explanations of common plant disease symptoms.
-4. Pest Management: Responsible pest prevention information.
-5. Soil & Irrigation Guidance: Accessible soil health and water-management information.
-6. Farmer-Friendly Responses: Simple explanations suitable for farming communities.
-7. Responsible AI: Avoids unsupported diagnoses and unsafe chemical recommendations.
+The following diagram represents the implemented project workflow, from dataset preparation to dashboard analytics.
 
-🧠 AI Development Approach
+flowchart TD
+    A["Agricultural Knowledge Dataset<br/>Kannada + English"] --> B["Adaption Labs<br/>Dataset Creation and Expansion"]
+    B --> C["Dataset Validation<br/>Python Validation Script"]
+    C --> D["Gemma 3 4B<br/>Base Model"]
+    D --> E["AutoScientist<br/>Training Optimization"]
+    E --> F["Supervised Fine-Tuning<br/>LoRA Adaptation"]
+    F --> G["KrishiMitra AI<br/>Trained Model"]
+    C --> H["Evaluation Preparation<br/>Test Cases and Review Template"]
+    G --> H
+    H --> I["Streamlit Dashboard"]
+    C --> I
+    I --> J["Dataset Analytics"]
+    I --> K["Language Analytics"]
+    I --> L["Evaluation Review"]
 
-The project follows the Adaptive Intelligence Challenge workflow using Adaption.
+Architecture note: The dashboard currently displays dataset and evaluation information. Live inference from the trained model is a planned integration unless separately connected and verified.
 
-1. Adaptive Data
+🌾 Agricultural Focus Areas
 
-- Generate agricultural training examples from a defined project intent.
-- Prepare Kannada and English question-answer examples.
-- Organize agricultural information into relevant topics.
-- Review data quality and remove repetitive or unreliable examples.
+KrishiMitra AI focuses on five agricultural domains:
 
-2. Blueprint
+1. Crop Farming – Crop-related knowledge and farming practices.
+2. Irrigation and Water Management – Water usage and irrigation guidance.
+3. Organic and Sustainable Agriculture – Environment-friendly farming practices.
+4. Pest and Disease Management – Agricultural pest and plant disease information.
+5. Soil Science – Soil health, nutrients, and soil management.
 
-- Define the model's intended behavior.
-- Establish response tone, safety guidelines and agricultural policies.
-- Configure the model for farmer-friendly responses.
+📚 Dataset Development
 
-3. AutoScientist
+A synthetic bilingual agricultural question-and-answer dataset was created for the project.
 
-- Customize and optimize the training recipe.
-- Evaluate model performance against the intended objective.
-- Compare results with a baseline model.
+Dataset details:
 
-4. Evaluation and Release
+- Dataset name: "krishi_mitra_agri_qa"
+- Initial dataset size: 1,000 records
+- Languages: Kannada and English
+- Domain: Agriculture
+- Focus areas: Five agricultural domains
+- Format: Instruction-based training data
 
-- Test multilingual understanding and response quality.
-- Document measurable performance improvements.
-- Publish the trained model and documentation when ready.
+The dataset was designed for domain-specific model customization. Synthetic data is not a substitute for verified agricultural recommendations from experts.
 
-🏗️ Planned Architecture
+⚙️ Model Training Methodology
 
-Farmer Question (Kannada / English)
-↓
-Language Understanding
-↓
-Agricultural Intelligence Model
-↓
-Agricultural Knowledge and Context
-↓
-Responsible Response Generation
-↓
-Farmer-Friendly Answer
+The project uses the following training workflow:
 
-🛠️ Technology Stack
+1. Prepare the agricultural instruction dataset.
+2. Validate the dataset using Python.
+3. Select Gemma 3 4B as the base model.
+4. Use Adaption AutoScientist to optimize the training configuration.
+5. Apply Supervised Fine-Tuning (SFT).
+6. Use Low-Rank Adaptation (LoRA) for parameter-efficient fine-tuning.
+7. Prepare evaluation test cases and human-review templates.
 
-Technology| Purpose
-Adaption| Adaptive data and model customization
-Adaptive Data| Agricultural training dataset generation
-AutoScientist| Model optimization and training
-Python| Data processing and experimentation
-Kaggle| Dataset hosting and experiments
-Hugging Face| Model publishing
-GitHub| Source code and documentation
+Training configuration:
 
-The final implementation stack will be updated as development progresses.
+Parameter| Value
+Base model| Gemma 3 4B
+Training method| SFT
+Fine-tuning| LoRA
+LoRA rank| 32
+LoRA alpha| 64
+Epochs| 3
+Learning rate| 0.00005
+Batch size| Maximum supported
 
-📊 Dataset Development
+📊 Evaluation Strategy
 
-The initial dataset is being developed using Adaption's Invent a Dataset capability.
+Evaluation preparation includes:
 
-Planned dataset categories:
+- Dataset validation.
+- Bilingual test cases.
+- Review templates for model responses.
+- Human review using a 1–5 scoring scale.
+- Review notes for answer quality and relevance.
 
-- Crop cultivation
-- Plant disease symptoms
-- Pest management
-- Soil health
-- Irrigation management
-- Fertilizer and nutrient management
-- Weather-related farming guidance
-- Sustainable agriculture
+Actual model accuracy and performance results will be reported only after completing inference-based testing and review.
 
-The dataset will include Kannada and English examples.
+🖥️ Dashboard
 
-Generated examples will be reviewed for accuracy, language quality, duplication and safety before being used for model training.
+The Streamlit dashboard is designed to present project information through:
 
-📈 Evaluation Strategy
+- Overview
+- Agriculture Insights
+- Language Analytics
+- Model Performance Configuration
+- Evaluation Center
+- Dataset Explorer
 
-The model will be evaluated using:
+The dashboard uses Python, Streamlit, Pandas, and Plotly.
 
-- Agricultural question understanding
-- Kannada language response quality
-- English language response quality
-- Answer relevance and clarity
-- Agricultural factual reliability
-- Safety of recommendations
+🛠️ Technologies Used
 
-Performance will be compared against a baseline model using the same evaluation questions.
-
-Actual evaluation results will be published after testing.
-
-🌍 Expected Impact
-
-KrishiMitra AI aims to:
-
-- Improve access to agricultural information.
-- Reduce language barriers for farmers.
-- Support agricultural knowledge accessibility.
-- Encourage responsible AI adoption in agriculture.
-- Contribute to technology-driven agricultural innovation.
+- Python
+- Adaption Labs
+- Gemma 3 4B
+- AutoScientist
+- Supervised Fine-Tuning
+- LoRA
+- Streamlit
+- Plotly
+- Pandas
+- Git and GitHub
 
 📁 Project Structure
 
-krishimitra-ai/
+krishi-mitra-ai/
 │
-├── dataset/
-│   └── README.md
+├── README.md
+├── requirements.txt
+├── dashboard.py
 │
-├── model/
-│   └── README.md
+├── assets/
+│   └── Architecture.png
+│
+├── data/
+│   ├── README.md
+│   └── dataset_schema.json
+│
+├── docs/
+│   ├── architecture.md
+│   ├── methodology.md
+│   └── evaluation.md
+│
+├── src/
+│   ├── validate_dataset.py
+│   └── evaluate.py
 │
 ├── evaluation/
-│   └── README.md
+│   ├── test_cases.json
+│   ├── results.md
+│   └── review_template.csv
 │
-├── demo/
-│   └── README.md
-│
-├── requirements.txt
-│
-└── README.md
+└── model/
+    └── model_card.md
 
-🚧 Current Development Status
+Update this structure if your actual repository contains different files.
 
-Status: In Development
+🚀 How to Run the Dashboard
 
-- [x] Project concept and problem identification
-- [x] GitHub repository creation
-- [x] Initial agricultural dataset generation initiated
-- [ ] Dataset quality review
-- [ ] Blueprint configuration
-- [ ] Model customization using AutoScientist
-- [ ] Baseline and customized model evaluation
-- [ ] Working demonstration
-- [ ] Kaggle publication
-- [ ] Hugging Face model release
+1. Clone the repository
 
-🔗 Project Links
+git clone https://github.com/soujanyapyati/krishi-mitra-ai.git
 
-- GitHub: This repository
-- Kaggle: Coming soon
-- Hugging Face: Coming soon
-- Project Demo: Coming soon
+2. Open the project folder
 
-🏆 Challenge
+cd krishi-mitra-ai
 
-Developed as part of the HackCulture Adaptive Intelligence Challenge, exploring Adaption's adaptive intelligence workflow to build, customize and release a specialized AI model.
+3. Install dependencies
 
-⚠️ Responsible AI Statement
+python -m pip install -r requirements.txt
 
-KrishiMitra AI is an agricultural information and educational project. Its responses are not a substitute for professional agricultural diagnosis or advice. Farmers should consult qualified agricultural experts or local agricultural institutions before making important crop-treatment decisions.
+If the requirements file is not complete, install the dashboard packages:
 
-👩‍💻 Project Author
+python -m pip install streamlit pandas plotly streamlit-option-menu
 
-Soujanya Nagaraj Pyati
+4. Run the dashboard
 
-AIML Student | AI Enthusiast | Building Solutions for Society
+python -m streamlit run dashboard.py
+
+The dashboard will open in your browser.
+
+🌟 Expected Impact
+
+KrishiMitra AI aims to:
+
+- Make agricultural information more accessible.
+- Reduce language barriers in digital agricultural assistance.
+- Encourage technology adoption in farming.
+- Support access to sustainable agricultural knowledge.
+- Explore AI solutions for agriculture and rural communities.
+
+🔮 Future Enhancements
+
+- Connect the trained model for live question answering.
+- Add verified agricultural knowledge from domain experts.
+- Improve Kannada language response quality.
+- Add voice-based farmer interaction.
+- Integrate weather and crop information services.
+- Publish model weights and documentation after successful export and validation.
+
+👩‍💻 Project Information
+
+Project: KrishiMitra AI
+Domain: Artificial Intelligence and Agriculture
+Languages: Kannada and English
+Focus: Bilingual Agricultural Assistance
+
+📌 Conclusion
+
+KrishiMitra AI explores how customized AI models can make agricultural knowledge more accessible through bilingual interaction. By combining agricultural datasets, model fine-tuning, and data visualization, the project aims to contribute to more inclusive and technology-enabled farming support.
 
 ---
 
-Making agricultural knowledge more accessible through multilingual AI. 🌱
+Built with 🌱 for smarter and more accessible agriculture.

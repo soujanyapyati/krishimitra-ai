@@ -1,0 +1,75 @@
+## System Architecture
+
+The architecture illustrates the implemented
+KrishiMitra AI development and analytics workflow.
+
+```mermaid
+flowchart TD
+    A["Synthetic Agriculture QA Dataset<br/>Kannada + English<br/>5 Agriculture Domains"]
+
+    B["Adaption Labs<br/>Data Creation and Expansion"]
+
+    C["Data Validation<br/>Python Validation Script"]
+
+    D["Gemma 3 4B Base Model"]
+
+    E["AutoScientist<br/>Training Optimization"]
+
+    F["Supervised Fine-Tuning<br/>LoRA Adaptation"]
+
+    G["Trained KrishiMitra AI Model"]
+
+    H["Evaluation Preparation<br/>Test Cases and Review Template"]
+
+    I["Streamlit Dashboard<br/>Python + Plotly"]
+
+    J["Dataset Analytics<br/>Language Distribution<br/>Evaluation Review"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+    C --> I
+    I --> J
+```## System Architecture
+
+The architecture illustrates the implemented
+KrishiMitra AI development and analytics workflow.
+
+```mermaid
+flowchart TD
+    A["Synthetic Agriculture QA Dataset<br/>Kannada + English<br/>5 Agriculture Domains"]
+
+    B["Adaption Labs<br/>Data Creation and Expansion"]
+
+    C["Data Validation<br/>Python Validation Script"]
+
+    D["Gemma 3 4B Base Model"]
+
+    E["AutoScientist<br/>Training Optimization"]
+
+    F["Supervised Fine-Tuning<br/>LoRA Adaptation"]
+
+    G["Trained KrishiMitra AI Model"]
+
+    H["Evaluation Preparation<br/>Test Cases and Review Template"]
+
+    I["Streamlit Dashboard<br/>Python + Plotly"]
+
+    J["Dataset Analytics<br/>Language Distribution<br/>Evaluation Review"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+    C --> I
+    I --> J
+```
