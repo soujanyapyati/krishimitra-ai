@@ -1,20 +1,21 @@
-KrishiMitra AI – System Architecture
+# KrishiMitra AI – System Architecture
 
-1. Project Overview
+## 1. Overview
 
-KrishiMitra AI is a bilingual agricultural question-answering assistant designed to provide farming-related information in Kannada and English.
+KrishiMitra AI is a bilingual agricultural AI assistant designed to provide accessible farming information in Kannada and English.
 
-2. System Components
+## 2. System Components
 
-- Data Generation: Agricultural instruction dataset created using Adaption Labs.
-- Data Preparation: Agriculture-focused question and answer pairs.
-- Dataset Expansion: Domain and diversity augmentation.
-- Base Model: Google Gemma 3 4B.
-- Training: Supervised Fine-Tuning (SFT) with LoRA.
-- Optimization: AutoScientist.
-- Evaluation: Testing agricultural responses in Kannada and English.
+- Dataset generation using Adaption Labs.
+- Agricultural instruction data preparation.
+- Domain and diversity dataset expansion.
+- AutoScientist training optimization.
+- Google Gemma 3 4B base model.
+- Supervised Fine-Tuning (SFT).
+- Low-Rank Adaptation (LoRA).
+- Bilingual model evaluation.
 
-3. Supported Agricultural Domains
+## 3. Supported Domains
 
 1. Crop Farming
 2. Irrigation and Water Management
@@ -22,15 +23,53 @@ KrishiMitra AI is a bilingual agricultural question-answering assistant designed
 4. Pest and Disease Management
 5. Soil Science
 
-4. Languages
+## 4. Languages
 
 - Kannada
 - English
 
-5. Workflow
+## 5. Architecture Workflow
 
-Dataset Creation → Data Preparation → Dataset Expansion → Model Training → Model Evaluation → Model Release
+Farmer Question
+       |
+       v
+Language and Query Input
+       |
+       v
+Agricultural AI Model
+       |
+       v
+Agricultural Knowledge Response
+       |
+       v
+Kannada or English Output
 
-6. Future Documentation
+## 6. Model Development Workflow
 
-Training results, evaluation metrics, model release details and deployment information will be documented after completion.
+Agricultural Intent
+       |
+       v
+Dataset Generation
+       |
+       v
+Dataset Expansion
+       |
+       v
+AutoScientist
+       |
+       v
+Gemma 3 4B + LoRA Training
+       |
+       v
+Model Evaluation
+       |
+       v
+Model Release
+
+## 7. Safety
+
+The assistant is intended to provide general agricultural information. High-impact decisions involving pesticides, crop diseases and chemical applications should be verified with qualified agricultural experts.
+
+## 8. Deployment
+
+The final deployment method and application interface will be documented after implementation.
