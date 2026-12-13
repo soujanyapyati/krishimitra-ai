@@ -1,0 +1,3 @@
+# KrishiMitra AI
+# Core validation and evaluation utilities use Python standard library.
+# No external dependencies are required for these scripts.

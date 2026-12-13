@@ -73,3 +73,14 @@ The assistant is intended to provide general agricultural information. High-impa
 ## 8. Deployment
 
 The final deployment method and application interface will be documented after implementation.
+flowchart TD
+    A["Farmer Questions"] --> B["Kannada / English Input"]
+    B --> C["Agricultural Intent Dataset"]
+    C --> D["Adaption Dataset Expansion"]
+    D --> E["AutoScientist"]
+    E --> F["Gemma 3 4B"]
+    F --> G["SFT + LoRA Training"]
+    G --> H["Trained KrishiMitra AI"]
+    H --> I["Kannada and English Evaluation"]
+    I --> J["Model Documentation and Release"]
+
