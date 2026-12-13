@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data and outputs
+*.log
+*.tmp
+evaluation/review_template.csv
+data/private/
+data/raw/
+
+# Model files
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.ckpt
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
