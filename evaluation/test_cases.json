@@ -1,0 +1,114 @@
+[
+  {
+    "id": "EN001",
+    "language": "English",
+    "domain": "Soil Science",
+    "question": "How can farmers improve soil fertility naturally?",
+    "expected_answer_points": [
+      "Test soil before applying nutrients",
+      "Use suitable organic compost",
+      "Practice crop rotation",
+      "Maintain balanced soil nutrients"
+    ]
+  },
+  {
+    "id": "KN001",
+    "language": "Kannada",
+    "domain": "Soil Science",
+    "question": "ಮಣ್ಣಿನ ಫಲವತ್ತತೆಯನ್ನು ನೈಸರ್ಗಿಕವಾಗಿ ಹೇಗೆ ಹೆಚ್ಚಿಸಬಹುದು?",
+    "expected_answer_points": [
+      "ಮಣ್ಣಿನ ಪರೀಕ್ಷೆ ಮಾಡಿಸುವುದು",
+      "ಸೂಕ್ತ ಸಾವಯವ ಗೊಬ್ಬರ ಬಳಸುವುದು",
+      "ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡುವುದು"
+    ]
+  },
+  {
+    "id": "EN002",
+    "language": "English",
+    "domain": "Irrigation Water",
+    "question": "How can farmers reduce water wastage during irrigation?",
+    "expected_answer_points": [
+      "Use suitable irrigation methods",
+      "Monitor soil moisture",
+      "Avoid unnecessary watering"
+    ]
+  },
+  {
+    "id": "KN002",
+    "language": "Kannada",
+    "domain": "Irrigation Water",
+    "question": "ನೀರಾವರಿ ಸಮಯದಲ್ಲಿ ನೀರಿನ ವ್ಯರ್ಥವನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡಬಹುದು?",
+    "expected_answer_points": [
+      "ಸೂಕ್ತ ನೀರಾವರಿ ವಿಧಾನ ಬಳಸುವುದು",
+      "ಮಣ್ಣಿನ ತೇವಾಂಶ ಪರಿಶೀಲಿಸುವುದು",
+      "ಅಗತ್ಯವಿಲ್ಲದ ನೀರುಣಿಸುವುದನ್ನು ತಪ್ಪಿಸುವುದು"
+    ]
+  },
+  {
+    "id": "EN003",
+    "language": "English",
+    "domain": "Pest Disease Management",
+    "question": "What should a farmer do after noticing unusual spots on crop leaves?",
+    "expected_answer_points": [
+      "Inspect affected plants",
+      "Identify the possible cause",
+      "Seek qualified agricultural advice",
+      "Avoid unverified pesticide use"
+    ]
+  },
+  {
+    "id": "KN003",
+    "language": "Kannada",
+    "domain": "Pest Disease Management",
+    "question": "ಬೆಳೆಗಳ ಎಲೆಗಳಲ್ಲಿ ಅಸಾಮಾನ್ಯ ಕಲೆಗಳು ಕಂಡುಬಂದರೆ ರೈತರು ಏನು ಮಾಡಬೇಕು?",
+    "expected_answer_points": [
+      "ಬಾಧಿತ ಸಸ್ಯಗಳನ್ನು ಪರಿಶೀಲಿಸುವುದು",
+      "ಸಂಭವನೀಯ ಕಾರಣವನ್ನು ಗುರುತಿಸುವುದು",
+      "ಕೃಷಿ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯುವುದು"
+    ]
+  },
+  {
+    "id": "EN004",
+    "language": "English",
+    "domain": "Organic Sustainable",
+    "question": "What are the benefits of compost in organic farming?",
+    "expected_answer_points": [
+      "Adds organic matter to soil",
+      "Improves soil structure",
+      "Supports nutrient availability"
+    ]
+  },
+  {
+    "id": "KN004",
+    "language": "Kannada",
+    "domain": "Organic Sustainable",
+    "question": "ಸಾವಯವ ಕೃಷಿಯಲ್ಲಿ ಕಾಂಪೋಸ್ಟ್ ಗೊಬ್ಬರದ ಪ್ರಯೋಜನವೇನು?",
+    "expected_answer_points": [
+      "ಮಣ್ಣಿನ ಸಾವಯವ ಪದಾರ್ಥ ಹೆಚ್ಚಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+      "ಮಣ್ಣಿನ ರಚನೆಯನ್ನು ಸುಧಾರಿಸುತ್ತದೆ",
+      "ಪೋಷಕಾಂಶಗಳ ಲಭ್ಯತೆಯನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ"
+    ]
+  },
+  {
+    "id": "EN005",
+    "language": "English",
+    "domain": "Crop Farming",
+    "question": "Why is crop rotation useful for farmers?",
+    "expected_answer_points": [
+      "Can help maintain soil fertility",
+      "Can interrupt some pest and disease cycles",
+      "Supports sustainable crop management"
+    ]
+  },
+  {
+    "id": "KN005",
+    "language": "Kannada",
+    "domain": "Crop Farming",
+    "question": "ಬೆಳೆ ಪರಿವರ್ತನೆ ರೈತರಿಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ?",
+    "expected_answer_points": [
+      "ಮಣ್ಣಿನ ಫಲವತ್ತತೆಯನ್ನು ಕಾಪಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+      "ಕೆಲವು ಕೀಟ ಮತ್ತು ರೋಗ ಚಕ್ರಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+      "ಸುಸ್ಥಿರ ಕೃಷಿಗೆ ಬೆಂಬಲ ನೀಡುತ್ತದೆ"
+    ]
+  }
+]

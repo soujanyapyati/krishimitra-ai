@@ -1,0 +1,17 @@
+# KrishiMitra AI - Project Dependencies
+
+# Dashboard framework
+streamlit>=1.40.0
+
+# Data processing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Interactive charts and visualizations
+plotly>=5.24.0
+
+# Dashboard navigation and icons
+streamlit-option-menu>=0.4.0
+
+# Image processing
+Pillow>=10.0.0

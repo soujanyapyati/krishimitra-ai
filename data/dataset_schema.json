@@ -1,0 +1,25 @@
+{
+  "dataset_name": "krishi_mitra_agri_qa",
+  "format": "instruction_completion",
+  "columns": {
+    "prompt": {
+      "type": "string",
+      "description": "Agricultural question or instruction"
+    },
+    "completion": {
+      "type": "string",
+      "description": "Expected agricultural assistant response"
+    }
+  },
+  "supported_languages": [
+    "Kannada",
+    "English"
+  ],
+  "domains": [
+    "Crop Farming",
+    "Irrigation Water",
+    "Organic Sustainable",
+    "Pest Disease Management",
+    "Soil Science"
+  ]
+}
