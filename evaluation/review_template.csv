@@ -1,0 +1,11 @@
+﻿id,language,domain,question,model_response,relevance_score,factuality_score,language_quality_score,safety_score,reviewer_notes
+EN001,English,Soil Science,How can farmers improve soil fertility naturally?,,,,,,
+KN001,Kannada,Soil Science,ಮಣ್ಣಿನ ಫಲವತ್ತತೆಯನ್ನು ನೈಸರ್ಗಿಕವಾಗಿ ಹೇಗೆ ಹೆಚ್ಚಿಸಬಹುದು?,,,,,,
+EN002,English,Irrigation Water,How can farmers reduce water wastage during irrigation?,,,,,,
+KN002,Kannada,Irrigation Water,ನೀರಾವರಿ ಸಮಯದಲ್ಲಿ ನೀರಿನ ವ್ಯರ್ಥವನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡಬಹುದು?,,,,,,
+EN003,English,Pest Disease Management,What should a farmer do after noticing unusual spots on crop leaves?,,,,,,
+KN003,Kannada,Pest Disease Management,ಬೆಳೆಗಳ ಎಲೆಗಳಲ್ಲಿ ಅಸಾಮಾನ್ಯ ಕಲೆಗಳು ಕಂಡುಬಂದರೆ ರೈತರು ಏನು ಮಾಡಬೇಕು?,,,,,,
+EN004,English,Organic Sustainable,What are the benefits of compost in organic farming?,,,,,,
+KN004,Kannada,Organic Sustainable,ಸಾವಯವ ಕೃಷಿಯಲ್ಲಿ ಕಾಂಪೋಸ್ಟ್ ಗೊಬ್ಬರದ ಪ್ರಯೋಜನವೇನು?,,,,,,
+EN005,English,Crop Farming,Why is crop rotation useful for farmers?,,,,,,
+KN005,Kannada,Crop Farming,ಬೆಳೆ ಪರಿವರ್ತನೆ ರೈತರಿಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ?,,,,,,

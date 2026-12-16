@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # KrishiMitra AI - Project Dependencies
 
 # Dashboard framework
@@ -15,3 +16,8 @@ streamlit-option-menu>=0.4.0
 
 # Image processing
 Pillow>=10.0.0
+=======
+# KrishiMitra AI
+# Core validation and evaluation utilities use Python standard library.
+# No external dependencies are required for these scripts.
+>>>>>>> 8ad585836166069d3f3e8cd87b2a67d0d356c3a1

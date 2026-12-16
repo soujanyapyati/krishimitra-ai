@@ -33,8 +33,11 @@ data/raw/
 .idea/
 .DS_Store
 Thumbs.db
+<<<<<<< HEAD
 
 .env
 __pycache__/
 *.pyc
 .venv/
+=======
+>>>>>>> 8ad585836166069d3f3e8cd87b2a67d0d356c3a1
