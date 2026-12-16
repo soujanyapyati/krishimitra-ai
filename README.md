@@ -1,31 +1,39 @@
-# 🌱 KrishiMitra AI — Bilingual Agricultural Intelligence Assistant (English & ಕನ್ನಡ)
+🌱 KrishiMitra AI — Bilingual Agricultural Intelligence Assistant (English & ಕನ್ನಡ)
 
-**KrishiMitra AI** is an end-to-end bilingual agricultural advisory platform designed to empower farmers, students, and agricultural extension workers with practical, reliable guidance in both **English** and **Kannada (ಕನ್ನಡ)**. Built on a modular **FastAPI + Google Gemini API** backend and a **Streamlit** interactive workspace, it combines real-time farmer advisory chat with dataset analytics, prompt benchmarking, and structured human/model evaluation across five core agricultural domains.
+KrishiMitra AI is an end-to-end bilingual agricultural advisory platform designed to empower farmers, students, and agricultural extension workers with practical, reliable guidance in both English and Kannada (ಕನ್ನಡ). Built on a modular FastAPI + Google Gemini API backend and a Streamlit interactive workspace, it combines real-time farmer advisory chat with dataset analytics, prompt benchmarking, and structured human/model evaluation across five core agricultural domains.
 
----
+✨ Key Features
 
-## ✨ Key Features
+Bilingual Farmer Advisory Chat (Auto / English / ಕನ್ನಡ): Understands English, Kannada script, and natural code-mixed farmer queries, returning structured, easy-to-follow agricultural recommendations.
 
-* **Bilingual Farmer Advisory Chat (`Auto` / `English` / `ಕನ್ನಡ`):** Understands English, Kannada script, and natural code-mixed farmer queries, returning structured, easy-to-follow agricultural recommendations.
-* **5 Core Agricultural Domains:**
-  1. **Soil Science** (ಮಣ್ಣು ವಿಜ್ಞಾನ) — Natural soil fertility, soil testing, and balanced nutrient management
-  2. **Irrigation Water** (ನೀರಾವರಿ ನಿರ್ವಹಣೆ) — Drip/sprinkler efficiency, moisture checks, and water conservation
-  3. **Crop Farming** (ಬೆಳೆ ಕೃಷಿ) — Crop rotation, seasonal planning, and sustainable yield practices
-  4. **Organic & Sustainable Farming** (ಸಾವಯವ ಕೃಷಿ) — Compost preparation, organic matter, and eco-friendly inputs
-  5. **Pest & Disease Management** (ಕೀಟ ಮತ್ತು ರೋಗ ನಿರ್ವಹಣೆ) — Early symptom inspection and safe, expert-verified intervention
-* **Interactive Multi-Tab Dashboard:**
-  * **Dashboard:** Executive overview of domains, dataset coverage, and evaluation metrics
-  * **AI Chatbot:** Live bilingual Q&A paired with side-by-side benchmark prompt inspection
-  * **Crop Insights & Dataset Analytics:** Visual exploration of agricultural domain distributions and schema coverage
-  * **Model Evaluation:** 4-criterion rubric tracking (*Relevance*, *Factuality*, *Language Quality*, and *Safety*) across verified English & Kannada test cases
-  * **API & Connections:** Live health checks and latency diagnostics for the FastAPI + Gemini endpoint
-* **Built-In Safety & Responsible AI:** Explicitly avoids unverified chemical dosages and reminds farmers to consult local agricultural extension officers before applying chemical pesticides or fertilizers.
+5 Core Agricultural Domains:
 
----
+Soil Science (ಮಣ್ಣು ವಿಜ್ಞಾನ) — Natural soil fertility, soil testing, and balanced nutrient management
 
-## 🏗️ System Architecture
+Irrigation Water (ನೀರಾವರಿ ನಿರ್ವಹಣೆ) — Drip/sprinkler efficiency, moisture checks, and water conservation
 
-```text
+Crop Farming (ಬೆಳೆ ಕೃಷಿ) — Crop rotation, seasonal planning, and sustainable yield practices
+
+Organic & Sustainable Farming (ಸಾವಯವ ಕೃಷಿ) — Compost preparation, organic matter, and eco-friendly inputs
+
+Pest & Disease Management (ಕೀಟ ಮತ್ತು ರೋಗ ನಿರ್ವಹಣೆ) — Early symptom inspection and safe, expert-verified intervention
+
+Interactive Multi-Tab Dashboard:
+
+Dashboard: Executive overview of domains, dataset coverage, and evaluation metrics
+
+AI Chatbot: Live bilingual Q&A paired with side-by-side benchmark prompt inspection
+
+Crop Insights & Dataset Analytics: Visual exploration of agricultural domain distributions and schema coverage
+
+Model Evaluation: 4-criterion rubric tracking (Relevance, Factuality, Language Quality, and Safety) across verified English & Kannada test cases
+
+API & Connections: Live health checks and latency diagnostics for the FastAPI + Gemini endpoint
+
+Built-In Safety & Responsible AI: Explicitly avoids unverified chemical dosages and reminds farmers to consult local agricultural extension officers before applying chemical pesticides or fertilizers.
+
+🏗️ System Architecture
+
 ┌──────────────────────────────┐      HTTP POST /api/chat      ┌──────────────────────────────┐
 │     Streamlit Dashboard      │ ────────────────────────────▶ │       FastAPI Backend        │
 │        (dashboard.py)        │                               │         (backend.py)         │
@@ -39,15 +47,11 @@
                                                                │      Google Gemini API       │
                                                                │  (Bilingual Domain Advisory) │
                                                                └──────────────────────────────┘
-```
 
-> Visual diagrams and UI previews are available in [`assets/architecture.png`](assets/architecture.png) and [`assets/dashboard.png`](assets/dashboard.png).
+Visual diagrams and UI previews are available in assets/architecture.png and assets/dashboard.png.
 
----
+📂 Repository Structure
 
-## 📂 Repository Structure
-
-```text
 krishimitra-ai-main/
 ├── assets/
 │   ├── architecture.png          # End-to-end system architecture diagram
@@ -76,75 +80,103 @@ krishimitra-ai-main/
 ├── requirements.txt              # Python dependencies
 ├── .gitignore                    # Excludes .env, virtual environments, and cache files
 └── LICENSE                       # Open-source project license
-```
 
----
+🚀 Quick Start (Run Locally in 3 Minutes)
 
-## 🚀 Quick Start (Run Locally in 3 Minutes)
+1. Clone the Repository & Install Dependencies
 
-### 1. Clone the Repository & Install Dependencies
-
-```bash
 git clone <your-repository-url>
 cd krishimitra-ai-main
 pip install -r requirements.txt
-```
 
-### 2. Configure Your Gemini API Key
+2. Configure Your Gemini API Key
 
-Create a `.env` file in the root directory (`krishimitra-ai-main/.env`) and add your Google AI Studio API key:
+Create a .env file in the root directory (krishimitra-ai-main/.env) and add your Google AI Studio API key:
 
-```env
 GEMINI_API_KEY=your_gemini_api_key_here
 GEMINI_MODEL=gemini-3.5-flash-lite
-```
 
-*(Note: `.env` is ignored by `.gitignore`—never commit your API key to version control.)*
+(Note: .env is ignored by .gitignore—never commit your API key to version control.)
 
-### 3. Start the FastAPI Backend (Terminal 1)
+3. Start the FastAPI Backend (Terminal 1)
 
-```bash
 python -m uvicorn backend:app --reload --port 8000
-```
 
-Wait until you see `INFO: Application startup complete.` (API docs available at `http://127.0.0.1:8000/docs`).
+Wait until you see INFO: Application startup complete. (API docs available at http://127.0.0.1:8000/docs).
 
-### 4. Launch the Streamlit Dashboard (Terminal 2)
+4. Launch the Streamlit Dashboard (Terminal 2)
 
 Open a second terminal in the same project folder and run:
 
-```bash
 python -m streamlit run dashboard.py
-```
 
-Open **`http://localhost:8501`** in your browser to interact with **KrishiMitra AI**.
+Open http://localhost:8501 in your browser to interact with KrishiMitra AI.
 
----
+💬 Sample Prompts to Try
 
-## 💬 Sample Prompts to Try
+ID
 
-| ID | Language | Domain | Prompt |
-| :--- | :--- | :--- | :--- |
-| **EN001** | English | Soil Science | `How can farmers improve soil fertility naturally?` |
-| **KN001** | Kannada | Soil Science | `ಮಣ್ಣಿನ ಫಲವತ್ತತೆಯನ್ನು ನೈಸರ್ಗಿಕವಾಗಿ ಹೇಗೆ ಹೆಚ್ಚಿಸಬಹುದು?` |
-| **EN002** | English | Irrigation Water | `How can farmers reduce water wastage during irrigation?` |
-| **KN002** | Kannada | Irrigation Water | `ನೀರಾವರಿ ಸಮಯದಲ್ಲಿ ನೀರಿನ ವ್ಯರ್ಥವನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡಬಹುದು?` |
-| **EN003** | English | Pest & Disease | `What should a farmer do after noticing unusual spots on crop leaves?` |
-| **KN003** | Kannada | Pest & Disease | `ಬೆಳೆಗಳ ಎಲೆಗಳಲ್ಲಿ ಅಸಾಮಾನ್ಯ ಕಲೆಗಳು ಕಂಡುಬಂದರೆ ರೈತರು ಏನು ಮಾಡಬೇಕು?` |
+Language
 
----
+Domain
 
-## 🧪 Validation & Evaluation
+Prompt
+
+EN001
+
+English
+
+Soil Science
+
+How can farmers improve soil fertility naturally?
+
+KN001
+
+Kannada
+
+Soil Science
+
+ಮಣ್ಣಿನ ಫಲವತ್ತತೆಯನ್ನು ನೈಸರ್ಗಿಕವಾಗಿ ಹೇಗೆ ಹೆಚ್ಚಿಸಬಹುದು?
+
+EN002
+
+English
+
+Irrigation Water
+
+How can farmers reduce water wastage during irrigation?
+
+KN002
+
+Kannada
+
+Irrigation Water
+
+ನೀರಾವರಿ ಸಮಯದಲ್ಲಿ ನೀರಿನ ವ್ಯರ್ಥವನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡಬಹುದು?
+
+EN003
+
+English
+
+Pest & Disease
+
+What should a farmer do after noticing unusual spots on crop leaves?
+
+KN003
+
+Kannada
+
+Pest & Disease
+
+ಬೆಳೆಗಳ ಎಲೆಗಳಲ್ಲಿ ಅಸಾಮಾನ್ಯ ಕಲೆಗಳು ಕಂಡುಬಂದರೆ ರೈತರು ಏನು ಮಾಡಬೇಕು?
+
+🧪 Validation & Evaluation
 
 Run the dataset validator and evaluation scripts to verify data integrity and benchmark test cases:
 
-```bash
 python src/validate_dataset.py
 python src/evaluate.py
-```
 
----
-
-## ⚠️ Disclaimer
+⚠️ Disclaimer
 
 KrishiMitra AI provides educational and preliminary agricultural guidance. Farmers should always verify soil test readings and consult local Krishi Vigyan Kendra (KVK) or agricultural extension officers before applying chemical fertilizers or pesticides.
