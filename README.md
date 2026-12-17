@@ -1,182 +1,244 @@
-🌱 KrishiMitra AI — Bilingual Agricultural Intelligence Assistant (English & ಕನ್ನಡ)
+# 🌱 KrishiMitra AI – Intelligent Bilingual Agriculture Assistant
 
-KrishiMitra AI is an end-to-end bilingual agricultural advisory platform designed to empower farmers, students, and agricultural extension workers with practical, reliable guidance in both English and Kannada (ಕನ್ನಡ). Built on a modular FastAPI + Google Gemini API backend and a Streamlit interactive workspace, it combines real-time farmer advisory chat with dataset analytics, prompt benchmarking, and structured human/model evaluation across five core agricultural domains.
+### AI-Powered Agriculture Intelligence Platform | Kannada & English
 
-✨ Key Features
+**Developed for: HackCulture – Adaptive Intelligence Challenge (Elimination Round)**
 
-Bilingual Farmer Advisory Chat (Auto / English / ಕನ್ನಡ): Understands English, Kannada script, and natural code-mixed farmer queries, returning structured, easy-to-follow agricultural recommendations.
+KrishiMitra AI is an AI-powered bilingual agriculture assistant designed to make agricultural knowledge more accessible to farmers through Kannada and English language support.
 
-5 Core Agricultural Domains:
+The platform combines Artificial Intelligence, a user-friendly dashboard, and agriculture-focused question answering to explore how technology can support the farming community.
 
-Soil Science (ಮಣ್ಣು ವಿಜ್ಞಾನ) — Natural soil fertility, soil testing, and balanced nutrient management
+---
 
-Irrigation Water (ನೀರಾವರಿ ನಿರ್ವಹಣೆ) — Drip/sprinkler efficiency, moisture checks, and water conservation
+## 🌾 1. Problem Statement
 
-Crop Farming (ಬೆಳೆ ಕೃಷಿ) — Crop rotation, seasonal planning, and sustainable yield practices
+Agriculture plays an important role in society and the economy. However, accessing useful agricultural information can be challenging, especially when information is not available in farmers' preferred regional languages.
 
-Organic & Sustainable Farming (ಸಾವಯವ ಕೃಷಿ) — Compost preparation, organic matter, and eco-friendly inputs
+Farmers may need guidance about crop farming, irrigation, pest management, soil health, and sustainable agricultural practices.
 
-Pest & Disease Management (ಕೀಟ ಮತ್ತು ರೋಗ ನಿರ್ವಹಣೆ) — Early symptom inspection and safe, expert-verified intervention
+KrishiMitra AI explores how Artificial Intelligence and regional-language support can help address this challenge.
 
-Interactive Multi-Tab Dashboard:
+## 💡 2. Proposed Solution
 
-Dashboard: Executive overview of domains, dataset coverage, and evaluation metrics
+KrishiMitra AI provides a bilingual AI agriculture assistant that supports users in Kannada and English.
 
-AI Chatbot: Live bilingual Q&A paired with side-by-side benchmark prompt inspection
+Users can interact with the chatbot and explore agriculture-related information through an interactive dashboard.
 
-Crop Insights & Dataset Analytics: Visual exploration of agricultural domain distributions and schema coverage
+The platform focuses on five major agricultural domains:
 
-Model Evaluation: 4-criterion rubric tracking (Relevance, Factuality, Language Quality, and Safety) across verified English & Kannada test cases
+- 🌾 Crop Farming
+- 💧 Irrigation and Water Management
+- 🌿 Organic and Sustainable Agriculture
+- 🐛 Pest and Disease Management
+- 🌱 Soil Science
 
-API & Connections: Live health checks and latency diagnostics for the FastAPI + Gemini endpoint
+## 🚀 3. Key Features
 
-Built-In Safety & Responsible AI: Explicitly avoids unverified chemical dosages and reminds farmers to consult local agricultural extension officers before applying chemical pesticides or fertilizers.
+- **Bilingual AI Chatbot:** Agriculture-related question answering in Kannada and English.
+- **Interactive Dashboard:** User-friendly interface for accessing agricultural information.
+- **Crop Insights:** Agriculture information organized around important farming topics.
+- **Dataset Analytics:** Explore bilingual agriculture question-and-answer data.
+- **Model Evaluation:** Interface for reviewing and assessing model responses.
+- **API Integration:** FastAPI backend connected to the chatbot service.
 
-🏗️ System Architecture
+## 🖥️ 4. Dashboard Modules
 
-┌──────────────────────────────┐      HTTP POST /api/chat      ┌──────────────────────────────┐
-│     Streamlit Dashboard      │ ────────────────────────────▶ │       FastAPI Backend        │
-│        (dashboard.py)        │                               │         (backend.py)         │
-│  • Bilingual Chat UI         │ ◀──────────────────────────── │  • Language & Safety Rules   │
-│  • Benchmark Prompt Viewer   │      JSON (Answer + ms)       │  • Workspace Health Checks   │
-│  • Evaluation & Analytics    │                               │  • Google Gemini SDK Client  │
-└──────────────────────────────┘                               └──────────────┬───────────────┘
-                                                                              │
-                                                                              ▼
-                                                               ┌──────────────────────────────┐
-                                                               │      Google Gemini API       │
-                                                               │  (Bilingual Domain Advisory) │
-                                                               └──────────────────────────────┘
+| Module | Description |
+|---|---|
+| Overview | Main project dashboard |
+| AI Chatbot | Kannada and English agriculture assistant |
+| Crop Insights | Agriculture-related information |
+| Dataset Analytics | Bilingual dataset exploration |
+| Model Evaluation | Response evaluation and review |
+| API & Connections | Backend and service connection information |
 
-Visual diagrams and UI previews are available in assets/architecture.png and assets/dashboard.png.
+## 🧠 5. AI Approach and Architecture
 
-📂 Repository Structure
+The current working application uses Google Gemini API to generate agriculture-related responses.
 
-krishimitra-ai-main/
-├── assets/
-│   ├── architecture.png          # End-to-end system architecture diagram
-│   └── dashboard.png             # Streamlit dashboard preview screenshot
-├── data/
-│   ├── README.md                 # Dataset documentation and domain breakdown
-│   └── dataset_schema.json       # Structured JSON schema for agricultural Q&A records
-├── docs/
-│   ├── architecture.md           # Technical architecture and API flow notes
-│   ├── evaluation.md             # Evaluation methodology and scoring rubric
-│   └── methodology.md            # Bilingual prompt engineering & safety guidelines
-├── evaluation/
-│   ├── results.md                # Benchmark evaluation summary
-│   ├── review_template.csv       # Human evaluation scoring sheet
-│   └── test_cases.json           # 10 verified English & Kannada benchmark test cases
-├── examples/
-│   ├── sample_questions.md       # Sample farmer queries across all 5 domains
-│   └── sample_responses.md       # Reference responses in English & Kannada
-├── model/
-│   └── model_card.md             # Model card, intended use, and safety limitations
-├── src/
-│   ├── evaluate.py               # Automated benchmark evaluation runner
-│   └── validate_dataset.py       # Dataset schema & integrity validator
-├── backend.py                    # FastAPI server connecting Streamlit to Gemini API
-├── dashboard.py                  # Interactive Streamlit application
-├── requirements.txt              # Python dependencies
-├── .gitignore                    # Excludes .env, virtual environments, and cache files
-└── LICENSE                       # Open-source project license
+### Current Architecture
 
-🚀 Quick Start (Run Locally in 3 Minutes)
+Farmer / User  
+↓  
+Streamlit Dashboard  
+↓  
+FastAPI Backend  
+↓  
+Google Gemini API  
+↓  
+Agriculture-related Response  
+↓  
+User
 
-1. Clone the Repository & Install Dependencies
+### Experimental Model Development
 
-git clone <your-repository-url>
-cd krishimitra-ai-main
+The project also includes an experimental Gemma 3 4B LoRA adapter developed using a bilingual agriculture question-and-answer dataset.
+
+The adapter is separately hosted on Hugging Face for further experimentation.
+
+**Important Model Status:**
+- Google Gemini API: Used by the current working chatbot.
+- Gemma 3 4B LoRA Adapter: Experimental and not currently connected to the live chatbot.
+
+## 🛠️ 6. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Interactive dashboard |
+| FastAPI | Backend API |
+| Google Gemini API | Current chatbot response generation |
+| Gemma 3 4B | Experimental base model |
+| LoRA | Experimental model adaptation |
+| Hugging Face | Model hosting |
+| Kaggle | Dataset and notebook hosting |
+| GitHub | Source code management |
+
+## 📊 7. Dataset
+
+The project uses a bilingual agriculture question-and-answer dataset covering agricultural topics in Kannada and English.
+
+The dataset supports agriculture-focused AI experimentation and model adaptation.
+
+**Kaggle Dataset:**
+
+https://www.kaggle.com/datasets/soujanyanagarajpyati/krishimitra-ai-bilingual-agriculture-dataset
+
+## 🤖 8. Hugging Face Model
+
+The experimental Gemma 3 4B LoRA adapter is available on Hugging Face.
+
+**Model Repository:**
+
+https://huggingface.co/Soujanyanp/KrishiMitra-AI
+
+**Model Details:**
+- Base Model: Google Gemma 3 4B
+- Adaptation Method: LoRA
+- Languages: Kannada and English
+- Domain: Agriculture
+
+The adapter is experimental and is not currently used by the live chatbot.
+
+## 📓 9. Kaggle Notebook
+
+The Kaggle notebook documents the inspection and experimentation associated with the Gemma 3 LoRA adapter.
+
+**Notebook:**
+
+https://www.kaggle.com/code/soujanyanagarajpyati/notebook1f4ce7a150
+
+## ⚙️ 10. Installation and Setup
+
+Follow these steps to run the project locally.
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/soujanyapyati/krishi-mitra-ai.git
+```
+
+### Step 2: Open the Project Folder
+
+```bash
+cd krishi-mitra-ai
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate it on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### Step 4: Install Dependencies
+
+If a `requirements.txt` file is available:
+
+```bash
 pip install -r requirements.txt
+```
 
-2. Configure Your Gemini API Key
+Otherwise, install the core packages:
 
-Create a .env file in the root directory (krishimitra-ai-main/.env) and add your Google AI Studio API key:
+```bash
+pip install streamlit fastapi uvicorn python-dotenv google-genai requests pandas
+```
 
-GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-3.5-flash-lite
+### Step 5: Configure the API Key
 
-(Note: .env is ignored by .gitignore—never commit your API key to version control.)
+Create a `.env` file in the project root directory.
 
-3. Start the FastAPI Backend (Terminal 1)
+Add your Google Gemini API key:
 
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Replace the placeholder with your own API key. Never upload your API key or `.env` file to GitHub.
+
+### Step 6: Start the Backend
+
+```bash
 python -m uvicorn backend:app --reload --port 8000
+```
 
-Wait until you see INFO: Application startup complete. (API docs available at http://127.0.0.1:8000/docs).
+### Step 7: Start the Dashboard
 
-4. Launch the Streamlit Dashboard (Terminal 2)
+Open another terminal in the project folder and run:
 
-Open a second terminal in the same project folder and run:
-
+```bash
 python -m streamlit run dashboard.py
+```
 
-Open http://localhost:8501 in your browser to interact with KrishiMitra AI.
+The dashboard will open in your browser.
 
-💬 Sample Prompts to Try
+## 🎯 11. Project Goals
 
-ID
+- Improve access to agriculture-related information.
+- Support regional-language interaction.
+- Explore AI applications in agriculture.
+- Develop an accessible bilingual agriculture assistant.
+- Encourage technology-driven agricultural innovation.
 
-Language
+## 🔮 12. Future Enhancements
 
-Domain
+- Connect and deploy the experimental Gemma 3 LoRA adapter.
+- Improve Kannada agriculture question answering.
+- Add crop disease image recognition.
+- Integrate weather and crop recommendation services.
+- Improve response evaluation and accuracy.
+- Explore voice-based interaction for farmers.
 
-Prompt
+## 🏆 13. Challenge Information
 
-EN001
+**Challenge:** HackCulture – Adaptive Intelligence Challenge  
+**Round:** Elimination Round  
+**Project:** KrishiMitra AI – Intelligent Bilingual Agriculture Assistant
 
-English
+This project explores the potential of Artificial Intelligence to address real-world agricultural information accessibility challenges.
 
-Soil Science
+## 👩‍💻 14. Developer
 
-How can farmers improve soil fertility naturally?
+**Soujanya Nagaraj Pyati**
 
-KN001
+AIML Student | AI Enthusiast | Building Solutions for Society
 
-Kannada
+## 🔗 15. Project Links
 
-Soil Science
+- **GitHub:** https://github.com/soujanyapyati/krishi-mitra-ai
+- **Kaggle Notebook:** https://www.kaggle.com/code/soujanyanagarajpyati/notebook1f4ce7a150
+- **Kaggle Dataset:** https://www.kaggle.com/datasets/soujanyanagarajpyati/krishimitra-ai-bilingual-agriculture-dataset
+- **Hugging Face Model:** https://huggingface.co/Soujanyanp/KrishiMitra-AI
+- **X Project Post:** https://x.com/Soujanyanp/status/2133519165134918033
 
-ಮಣ್ಣಿನ ಫಲವತ್ತತೆಯನ್ನು ನೈಸರ್ಗಿಕವಾಗಿ ಹೇಗೆ ಹೆಚ್ಚಿಸಬಹುದು?
+---
 
-EN002
+### 🌱 AI for Agriculture. Innovation for Society.
 
-English
-
-Irrigation Water
-
-How can farmers reduce water wastage during irrigation?
-
-KN002
-
-Kannada
-
-Irrigation Water
-
-ನೀರಾವರಿ ಸಮಯದಲ್ಲಿ ನೀರಿನ ವ್ಯರ್ಥವನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡಬಹುದು?
-
-EN003
-
-English
-
-Pest & Disease
-
-What should a farmer do after noticing unusual spots on crop leaves?
-
-KN003
-
-Kannada
-
-Pest & Disease
-
-ಬೆಳೆಗಳ ಎಲೆಗಳಲ್ಲಿ ಅಸಾಮಾನ್ಯ ಕಲೆಗಳು ಕಂಡುಬಂದರೆ ರೈತರು ಏನು ಮಾಡಬೇಕು?
-
-🧪 Validation & Evaluation
-
-Run the dataset validator and evaluation scripts to verify data integrity and benchmark test cases:
-
-python src/validate_dataset.py
-python src/evaluate.py
-
-⚠️ Disclaimer
-
-KrishiMitra AI provides educational and preliminary agricultural guidance. Farmers should always verify soil test readings and consult local Krishi Vigyan Kendra (KVK) or agricultural extension officers before applying chemical fertilizers or pesticides.
+**KrishiMitra AI – Making Agricultural Knowledge More Accessible Through Artificial Intelligence.**
